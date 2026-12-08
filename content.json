@@ -50,7 +50,7 @@
         "url": "./assets/uploads/black-cat-detective-cover.jpg",
         "alt": { "zh": "黑猫侦探 剧照", "en": "Black Cat Detective still" }
       },
-      "video": { "kind": "bilibili", "bvid": "" }
+      "video": { "kind": "bilibili", "bvid": "BV15aCczpENK" }
     },
     {
       "id": "w2",
@@ -68,7 +68,7 @@
         "url": "./assets/uploads/little-carrot-shopping-cover.jpg",
         "alt": { "zh": "小萝卜买菜 剧照", "en": "Little Carrot Goes Shopping still" }
       },
-      "video": { "kind": "bilibili", "bvid": "" }
+      "video": { "kind": "bilibili", "bvid": "BV1oWCczoEoQ" }
     },
     {
       "id": "w3",
@@ -86,7 +86,7 @@
         "url": "./assets/uploads/snickers-fantasy-ad-cover.jpg",
         "alt": { "zh": "士力架广告 剧照", "en": "Snickers Fantasy Ad still" }
       },
-      "video": { "kind": "bilibili", "bvid": "" }
+      "video": { "kind": "bilibili", "bvid": "BV1ZWCczZEay" }
     },
     {
       "id": "w4",
@@ -236,7 +236,7 @@
         "url": "./assets/uploads/wonton-soup-cover.jpg",
         "alt": { "zh": "《事已至此，先吃碗馄饨吧》系列 第 1 集封面", "en": "Wonton Soup Chronicles EP1 cover" }
       },
-      "video": { "kind": "bilibili", "bvid": "" }
+      "video": { "kind": "bilibili", "bvid": "BV1RbCczWEXh" }
     }
   ],
   "projects": [],
