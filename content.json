@@ -1,5 +1,4 @@
 {
-  "deployId": "ACB1F6FFE3F87810",
   "version": 1,
   "lang": "zh",
   "theme": "noir_gold",
@@ -210,6 +209,34 @@
           "alt": { "zh": "云亭望月", "en": "Cloud Pavilion Under the Moon" }
         }
       ]
+    },
+    {
+      "id": "w7",
+      "type": "video",
+      "title": { "zh": "第 1 集", "en": "Episode 1" },
+      "year": "2026",
+      "summary": {
+        "zh": "3D国漫风格的系列漫剧：逍遥剑宗天才弟子谢云归修炼归来，却发现宗门已于 300 年前倒闭，面对死敌寂灭剑宗的穷追不舍、仙人两届的激烈冲突，谢云归毅然决定——事已至此，先吃碗馄饨吧。",
+        "en": "A 3D national-comic style series drama: Xie Yungui, a once-prodigy of the Xiaoyao Sword Sect, returns from closed-door cultivation only to find his sect collapsed three hundred years ago. Chased by the rival Jiemie Sect and caught between feuding immortal realms, he makes one decision — when all else fails, first go eat a bowl of wontons."
+      },
+      "tools": [],
+      "featured": true,
+      "collection": {
+        "id": "series-wonton-soup",
+        "title": { "zh": "《事已至此，先吃碗馄饨吧》系列", "en": "Wonton Soup Chronicles" },
+        "episode": 1,
+        "cover": {
+          "kind": "url",
+          "url": "./assets/uploads/wonton-soup-cover.jpg",
+          "alt": { "zh": "《事已至此，先吃碗馄饨吧》系列 横版海报", "en": "Wonton Soup Chronicles poster" }
+        }
+      },
+      "cover": {
+        "kind": "url",
+        "url": "./assets/uploads/wonton-soup-cover.jpg",
+        "alt": { "zh": "《事已至此，先吃碗馄饨吧》系列 第 1 集封面", "en": "Wonton Soup Chronicles EP1 cover" }
+      },
+      "video": { "kind": "local", "url": "./assets/uploads/wonton-soup-ep01.mp4" }
     }
   ],
   "projects": [],
@@ -255,7 +282,7 @@
       }
     ],
     "stats": [
-      { "label": { "zh": "作品", "en": "Works" }, "value": "6" },
+      { "label": { "zh": "作品", "en": "Works" }, "value": "7" },
       { "label": { "zh": "AI 工具", "en": "AI Tools" }, "value": "10+" },
       { "label": { "zh": "全流程独立交付", "en": "End-to-End" }, "value": "1 人" }
     ]
